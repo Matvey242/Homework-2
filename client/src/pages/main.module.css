@@ -1,0 +1,106 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 70vw;
+    height: 80vh;
+    border: 3px solid black;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 55px;
+}
+
+.div1 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.div2 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.div2-1 {
+    width: 100%;
+    height: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+    gap: 10px;
+    text-align: center;
+}
+
+.div2-2 {
+    width: 100%;
+    height: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    gap: 10px;
+    text-align: center;
+}
+
+.btn {
+    width: 40%;
+    height: 50px;
+    cursor: pointer;
+    border: 2px solid black;
+    border-radius: 7px;
+}
+
+.span {
+    font-size: 18px;
+}
+
+.line {
+    width: 3px;
+    height: 90%;
+    background-color: black;
+    border-radius: 7px;
+}
+
+.list {
+    list-style-type: none;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.li {
+    width: 90%;
+    height: 80px;
+    font-size: 30px;
+    border: 3px solid black;
+    background-color: rgb(241, 192, 192);
+    padding: 5px;
+}
+
+.liUp {
+    width: 100%;
+    height: 50%;
+}
+
+.liDown {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: end;
+}
